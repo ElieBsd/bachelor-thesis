@@ -158,3 +158,11 @@ Toute exécution sans argument valide imprime la liste complète des modes et re
 ```bash
 ./sat_solver
 ```
+
+---
+
+## Évaluation
+
+Ce travail de Bachelor a obtenu la note de **6.0 / 6**.
+
+<img src="assets/mail_note_bachelor.jpg" alt="Mail de Pierre Leone annonçant la note de 6.0" width="800"/>
